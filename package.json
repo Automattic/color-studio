@@ -19,7 +19,7 @@
     "babel-loader": "10.1.1",
     "bezier-easing": "3.2.0",
     "bootstrap": "5.3.8",
-    "chroma-js": "3.2.0",
+    "chroma-js": "3.3.0",
     "concurrently": "10.0.6",
     "copy-text-to-clipboard": "2.2.0",
     "css-loader": "7.1.5",
