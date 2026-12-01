@@ -40,7 +40,7 @@
     "svgo": "4.1.0",
     "url-loader": "4.1.1",
     "webpack": "5.113.0",
-    "webpack-cli": "7.2.3",
+    "webpack-cli": "7.3.1",
     "webpack-dev-server": "6.1.0",
     "xo": "5.0.1"
   },
