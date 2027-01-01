@@ -41,7 +41,7 @@
     "url-loader": "4.1.1",
     "webpack": "5.114.5",
     "webpack-cli": "8.0.0",
-    "webpack-dev-server": "6.1.0",
+    "webpack-dev-server": "6.4.1",
     "xo": "5.0.1"
   },
   "scripts": {
